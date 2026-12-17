@@ -88,13 +88,13 @@ https://ksdevl.github.io/My-Webpage/
 ## 8. 스크린샷
 
 ### Desktop
-![Desktop](images/desktop_main.png)
+![Desktop](images/desktop_main.PNG)
 
 ### Mobile
 ![Mobile](images/mobile_main.jpg)
 
 ### Dark Mode
-![Dark Mode](images/desktop_main_dark.png)
+![Dark Mode](images/desktop_main_dark.PNG)
 
 ## 9. 학습 내용
 
