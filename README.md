@@ -88,13 +88,13 @@ https://ksdevl.github.io/my-portfolio/
 ## 8. 스크린샷
 
 ### Desktop
-![Desktop](docs/desktop.png)
+![Desktop](images/desktop_main.png)
 
 ### Mobile
-![Mobile](docs/mobile.png)
+![Mobile](images/mobile_main.jpg)
 
 ### Dark Mode
-![Dark Mode](docs/dark-mode.png)
+![Dark Mode](images/desktop_main_dark.png)
 
 ## 9. 학습 내용
 
