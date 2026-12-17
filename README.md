@@ -77,7 +77,7 @@ My-Webpage/
 
 ## 6. 배포 URL
 
-https://ksdevl.github.io/my-portfolio/
+https://ksdevl.github.io/My-Webpage/
 
 ## 7. 실행 방법
 
