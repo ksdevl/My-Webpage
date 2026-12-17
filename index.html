@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="개발 학습과 프로젝트를 소개하는 개인 포트폴리오입니다.">
+    <title>Developer Portfolio</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script type="module" src="./js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                DEV<span>.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="메뉴 열기"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button
+                class="theme-toggle"
+                id="theme-toggle"
+                aria-label="다크 모드 전환"
+                type="button"
+            >
+                <span id="theme-icon">🌙</span>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+
+                <p class="hero-label">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>
+                    Hello, I'm <span class="highlight">Developer</span>
+                </h1>
+
+                <h2 class="hero-subtitle">
+                    I am learning
+                    <span id="typing-text">Python</span>
+                </h2>
+
+                <p class="hero-description">
+                    새로운 기술을 배우고 직접 구현하며
+                    성장하는 개발자입니다.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section class="section about" id="about">
+            <div class="container">
+
+                <h2 class="section-title">About Me</h2>
+
+                <div class="about-content">
+
+                    <div class="about-image">
+                        <img
+                            src="./images/profile.jpg"
+                            alt="포트폴리오 작성자의 프로필 사진"
+                        >
+                    </div>
+
+                    <article class="about-text">
+                        <h3>안녕하세요. 개발을 배우고 있습니다.</h3>
+
+                        <p>
+                            다양한 프로그래밍 기술을 학습하고
+                            실제 프로젝트를 통해 문제 해결 능력을
+                            키우고 있습니다.
+                        </p>
+
+                        <p>
+                            Python, Docker, Git 등의 기술을 경험했으며
+                            웹 개발과 AI 분야로 학습 영역을 넓혀가고 있습니다.
+                        </p>
+
+                        <p>
+                            단순히 코드를 작성하는 것을 넘어
+                            동작 원리를 이해하고 효율적인 방법을
+                            고민하는 것을 중요하게 생각합니다.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Skills -->
+        <section class="section skills" id="skills">
+            <div class="container">
+
+                <h2 class="section-title">My Skills</h2>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <h3>Python</h3>
+                        <p>Programming</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Web Structure</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Web Design</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Web Interaction</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Git</h3>
+                        <p>Version Control</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Docker</h3>
+                        <p>Container</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Projects -->
+        <section class="section projects" id="projects">
+            <div class="container">
+
+                <h2 class="section-title">My Projects</h2>
+
+                <p class="section-description">
+                    GitHub 저장소에서 프로젝트를 불러옵니다.
+                </p>
+
+                <div class="project-filters" id="project-filters">
+                    <button class="filter-btn active" data-language="all">
+                        All
+                    </button>
+                </div>
+
+                <div
+                    id="project-status"
+                    class="project-status"
+                    role="status"
+                    aria-live="polite"
+                >
+                    프로젝트를 불러오는 중입니다.
+                </div>
+
+                <div class="projects-grid" id="projects-grid"></div>
+
+                <button
+                    id="retry-button"
+                    class="btn btn-primary retry-button"
+                    type="button"
+                    hidden
+                >
+                    다시 시도
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="container">
+
+                <h2 class="section-title">Contact Me</h2>
+
+                <p class="section-description">
+                    궁금한 점이나 문의사항이 있다면 메시지를 남겨주세요.
+                </p>
+
+                <form id="contact-form" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">이름</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="이름을 입력하세요"
+                            required
+                        >
+                        <small class="error-message" id="name-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">이메일</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required
+                        >
+                        <small class="error-message" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">메시지</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="메시지를 입력하세요"
+                            required
+                        ></textarea>
+                        <small class="error-message" id="message-error"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+
+                    <p id="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <p>
+                © <span id="current-year"></span>
+                Developer Portfolio. All Rights Reserved.
+            </p>
+
+            <div class="social-links">
+                <a
+                    href="https://github.com/ksdevl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Scroll Top -->
+    <button
+        id="scroll-top"
+        class="scroll-top"
+        type="button"
+        aria-label="맨 위로 이동"
+    >
+        ↑
+    </button>
+
+</body>
+</html>
